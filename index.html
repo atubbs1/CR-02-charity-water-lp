@@ -7,41 +7,35 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<!-- Top section with two columns: Logo and Our Mission -->
+<section style="width: 100%; display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; max-width: 1100px; margin-left: auto; margin-right: auto; padding-top: 10px; padding-bottom: 10px;">
+    <!-- Logo on the far left -->
+        <div style="flex: 1; display: flex; align-items: center; justify-content: flex-start; margin-left: 60px;">
+            <img src="img/cw_logo.png" alt="Charity Water Logo" style="max-width: 150px; height: auto;">
+        </div>
+    <!-- Our Mission button on the far right -->
+        <div style="flex: 1; display: flex; align-items: center; justify-content: flex-end; margin-right: 60px;">
+            <button style="width: 150px; height: 60px; background-color: #fed8c1; color: #222; border: none; border-radius: 5px; cursor: pointer; font-size: 1.1em;">Our Mission</button>
+        </div>
+</section>
+
     <!-- Hero Section: This is the main banner at the top of the page -->
-    <section class="hero">
-        <!-- Main headline -->
-        <h1>Clean Water for Everyone</h1>
-        <!-- Subheadline -->
-        <p>Join us in bringing safe, clean water to communities in need.</p>
+    <section class="hero" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 350px; background-color: #f0f8ff;">
+                <!-- Main headline split into two lines after 'Glasses' -->
+                                                <h1 style="text-align: left; margin-left: -200px;">
+                                                    From Gallons to Glasses,<br>
+                                                    Clean Water Will Reach All Classes.
+                                                </h1>
+                                                <!-- Subheadline moved even more left -->
+                                                <p style="text-align: left; margin-left: -200px;">Every Dollar Helps Fund Real Systems- See the Change you Make in Real Time.</p>
     </section>
 
-    <!-- Story Section: This tells the story of the nonprofit -->
-    <section class="story">
-        <h2>Our Story</h2>
-        <p>
-         
-    </section>
+    <!-- Donate Now button overlapping slightly with the hero section image -->
+    <div style="width: 100%; display: flex; justify-content: center; position: relative; top: -70px; z-index: 2;">
+        <a href="#" class="donate-button" style="box-shadow: 0 4px 12px rgba(46,157,247,0.15);">Donate Now to Fund Clean Water</a>
+    </div>
 
     <!-- Real-World Impact Story Section -->
-    <section class="impact-story">
-        <!-- Section headline -->
-        <h2>Real Impact: Meet Amina</h2>
-        <!-- Container for image and text -->
-        <div class="impact-content">
-            <!-- Impact image -->
-            <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=600&q=80" alt="Amina smiling with clean water" class="impact-image">
-            <!-- Impact story text -->
-            <p>
-                Amina used to walk miles every day to collect water for her family. Thanks to your support, her village now has a clean water well. Amina can go to school and her family is healthier and happier.
-            </p>
-        </div>
-    </section>
 
-    <!-- Call-to-Action Section: This encourages visitors to take action -->
-    <section class="call-to-action">
-        <h2>Make a Difference</h2>
-        <p>Your support can help save lives. Every donation brings us closer to a world with clean water for all.</p>
-        <a href="#" class="donate-button">Donate Now</a>
-    </section>
 </body>
 </html>

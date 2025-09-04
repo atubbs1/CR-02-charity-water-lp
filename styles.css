@@ -1,3 +1,8 @@
+/* Our Mission button hover effect */
+button[style*="Our Mission"]:hover {
+  background-color: #ffc907 !important;
+  color: #222 !important;
+}
 /* charity: water Brand Colors & Fonts
 
 Primary Colors:
@@ -25,11 +30,15 @@ Fonts:
 
 /* Set up the main font and background color for the whole page */
 body {
-  background-color: #f4f8fb; /* Soft light blue for a fresh look */
-  font-family: 'Avenir', 'Proxima Nova', Arial, sans-serif;
+  background-color: #036; /* Soft light blue for a fresh look */
+  font-family: 'Proxima Nova', Arial, Helvetica, sans-serif;
   margin: 0;
   padding: 0;
   color: #222;
+/* Ensure all headings and buttons use Proxima Nova font */
+h1, h2, h3, h4, h5, h6, button, .donate-button {
+  font-family: 'Proxima Nova', Arial, Helvetica, sans-serif;
+}
 }
 
 /* Add a slight shadow and rounded corners to each section for depth */
@@ -37,21 +46,35 @@ section {
   background: #fff; /* White background for sections */
   border-radius: 12px; /* Rounded corners */
   box-shadow: 0 2px 8px rgba(46, 157, 247, 0.07); /* Soft blue shadow */
-  margin: 24px 10px; /* Space between sections */
+  margin: 24px auto; /* Center sections horizontally */
   padding: 24px 16px;
+  max-width: 1100px; /* Limit width for large screens */
 }
 
 /* Hero Section Styles */
 .hero {
   position: relative; /* Needed for overlay */
   /* Set a background image that covers the whole section */
-  background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1500&q=80');
+  background-image: url('https://cdn2.dropmarkusercontent.com/52043/7d5b1cd3f04618d648509e97ec3296efea3306283c92d00b2ae71b307d190447/7836_Ethiopia_2019_CG-.jpg?Expires=1757008130&Signature=PkFnawTBr7MxTPsCus7KcEwXCe0LS7ydoAJn0Kb2MGUROvsbXYjSnekpLTaJma1DQGOdcewOIFHmIZ9dmSlpaSaRqgWRnLVZktbctQx9N7aLHDjJ-mGk-WUtedqhADF9PYlQoV2kgiu-n12c1Ps3yUbUTKHOEqKLj5rboZ4LceoAzOx4EaR3iwt150nTGaU8xr~7~kuM52pnL1B8bTzN3-UlII4V0TXfC7oFd3CboMUO2ynCnUM71jmFS5EcXTIw1WozC~hcQfnV05rtszTIBhFkC-0ixNKduhLiWE5kLu7jWgvI~ZTjuxuEdRV~BTpEZYn-wR212Snu3Wk9S8VA3g__&Key-Pair-Id=APKAITQYWVEN757ZA4KQ');
   background-size: cover;      /* Make the image cover the whole area */
   background-position: center; /* Center the image */
   background-repeat: no-repeat;
   color: #fff;                 /* White text for contrast */
-  text-align: center;          /* Center the text */
+  text-align: left;            /* Left align the text */
   padding: 60px 20px;          /* Add space above and below */
+  min-height: 700px;           /* Make hero section tall enough for the whole image on full screen */
+  max-width: 1100px;           /* Limit width for large screens */
+  margin: 24px auto;           /* Center hero section horizontally */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+@media (max-width: 600px) {
+  .hero {
+    min-height: 300px;
+    padding: 40px 10px;
+  }
+}
   border-radius: 0 0 16px 16px; /* Only round bottom corners */
 
   /* Add a dark overlay for better text readability */
@@ -67,12 +90,14 @@ section {
   letter-spacing: 1px;
   margin-bottom: 15px;
   text-shadow: 0 2px 8px rgba(0,0,0,0.15); /* Soft shadow for readability */
+  margin-left: 40px;
 }
 
 /* Style the subheadline */
 .hero p {
   font-size: 1.2em;
   margin-top: 0;
+  margin-left: 40px;
   text-shadow: 0 1px 4px rgba(0,0,0,0.12);
 }
 
@@ -111,13 +136,13 @@ h2 {
 /* Donate Button Styles */
 .donate-button {
   display: inline-block;
-  background-color: #4FCB53; /* Green */
-  color: #fff;
-  padding: 14px 32px;
+  background-color: #fed8c1; /* Green */
+  color: #000000;
+  padding: 18px 40px;
   text-decoration: none;
-  border-radius: 6px;
+  border-radius: 10px;
   font-weight: bold;
-  font-size: 1.1em;
+  font-size: 1.25em;
   margin-top: 18px;
   box-shadow: 0 2px 8px rgba(79, 203, 83, 0.10);
   transition: background 0.3s, transform 0.2s;
@@ -127,7 +152,7 @@ h2 {
 
 /* Change button color when hovered */
 .donate-button:hover {
-  background-color: #159A48; /* Dark Green */
+  background-color: #FFC907; /* Dark Green */
   transform: translateY(-2px) scale(1.04); /* Slight lift */
 }
 
